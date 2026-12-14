@@ -1,0 +1,4 @@
+{
+  "metainfo": "plugin/meta.json",
+  "main": "plugin/src/main.py"
+}

@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.rewind.qa.platform">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <application android:label="Rewind platform probe" android:allowBackup="false">
+        <activity android:name=".ProbeActivity" android:exported="true"/>
+    </application>
+</manifest>

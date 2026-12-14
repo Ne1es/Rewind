@@ -1,0 +1,10 @@
+{
+  "id": "rewind",
+  "name": "Rewind",
+  "description": "Automatically saves published exteraGram notifications to an encrypted local history while enabled. Disable the plugin to stop recording.",
+  "author": "Rewind",
+  "version": "1.0.0",
+  "app_version": ">=13.2.2",
+  "sdk_version": ">=1.4.6.5",
+  "requirements": ""
+}
