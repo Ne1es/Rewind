@@ -1,7 +1,7 @@
 Rewind 1.0.0 - обновление существующего .plugin
 
 Целевая среда: exteraGram 13.2.2, Plugin SDK 1.4.6.5.
-Файл: Rewind-1.0.0.plugin.
+Файл: Rewind.plugin.
 
 1. Передайте файл на телефон и откройте его в exteraGram.
 2. Обновите существующий Rewind (ID rewind), не удаляя плагин,
